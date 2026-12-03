@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header-v4.svg" alt="Hi, I'm Anthony 👋 — building apps, running a homelab, shipping websites, and learning by building and breaking things" width="100%">
+  <img src="./assets/header-v5.svg" alt="Hi, I'm Anthony 👋 — building apps, running a homelab, shipping websites, and learning by building and breaking things" width="100%">
 </p>
 
 Insurance pro by day, self-taught builder the rest of the time. I like taking a real problem, at work or at home, and building the tool that fixes it. Most of what I make starts as a question to Claude and ends as something I actually use.
@@ -8,17 +8,11 @@ Insurance pro by day, self-taught builder the rest of the time. I like taking a 
 
 - 💻 **Apps and tools**: small, practical apps for real problems, built with Claude Code
 - 🌐 **Websites**: designing and shipping my own sites on Cloudflare Pages
-- 🖧 **Homelab**: a rack-mounted UniFi network, a NAS, and a self-hosted Docker stack
+- 🖥️ **Homelab**: a rack-mounted UniFi network, a NAS, and a self-hosted Docker stack
 - 🏠 **Smart home**: Home Assistant tying the house together
 - 🤖 **Automation + AI**: wiring APIs and AI together so the boring parts run themselves
-- 🔨 **Home renovation**: planning an old house's renovation with the same care: measure, spec, compare, then build
 
-### 🧭 How I work
-
-- **Measure first, then decide.** Real numbers beat guesses.
-- **Nothing running I don't know about.** Every service, account and file gets written down, with how to tear it down.
-- **Read it before it goes public.** No secrets in repos, ever.
-- **Learn by doing.** Build it, break it, fix it, write down what I learned.
+Off-screen, I'm renovating an old house room by room and experimenting in the kitchen.
 
 ### ⚙️ Toolbox
 
@@ -38,5 +32,3 @@ Insurance pro by day, self-taught builder the rest of the time. I like taking a 
 ### 📫 Find me
 
 <a href="https://apliguori.com/"><img src="https://img.shields.io/badge/apliguori.com-0d1b2e?style=for-the-badge&logo=googlechrome&logoColor=67e8f9" alt="apliguori.com"></a>
-
-<sub>Currently building, breaking, and figuring things out.</sub>
